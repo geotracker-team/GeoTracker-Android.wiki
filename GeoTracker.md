@@ -15,7 +15,7 @@ Date: October 10, 2017
 The objective of the workshop of ideas is to present the application to be developed as ICT project. 
 We have to make individually a short presentation in English (5-10 minutes) with the following contents:
 
-    Describe the application main idea
-    Show the economic & technological viability
-    You have to promote/sell your project/idea
+* Describe the application main idea
+* Show the economic & technological viability
+* You have to promote/sell your project/idea
 
