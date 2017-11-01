@@ -19,3 +19,5 @@ We have to make individually a short presentation in English (5-10 minutes) with
 * Show the economic & technological viability
 * You have to promote/sell your project/idea
 
+This is the presentation of the project:
+[1rst Presentation (pdf)](https://github.com/geotracker-team/GeoTracker/blob/dsm9-patch-1/1st%20Presentation.pdf)
