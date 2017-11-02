@@ -51,7 +51,7 @@ In this first sprint we will deliver the following:
    * Main use cases
    * General architecture
    * Data model
-   * Product backlog
+   * [Product backlog](https://app.zenhub.com/workspace/o/geotracker-team/geotracker/boards)
    * Sprint backlog tasks + dedication time to each one (an estimation)
    * Main screens design mockup
    * Navigation schema between activities
