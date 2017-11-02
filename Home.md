@@ -1,4 +1,4 @@
-# Introduction
+# GeoTracker
 Welcome to the GeoTracker wiki!
 
 In this wiki we will document all the information of the product development process.
