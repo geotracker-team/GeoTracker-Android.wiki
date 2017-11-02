@@ -12,6 +12,7 @@ In this document we will expose the initial product requirements, including func
 
 # Workshop
 Date: October 10, 2017
+
 The objective of the workshop of ideas is to present the application to be developed as ICT project. 
 We have to make individually a short presentation in English (5-10 minutes) with the following contents:
 
@@ -21,3 +22,23 @@ We have to make individually a short presentation in English (5-10 minutes) with
 
 This is the presentation of the project:
 [1rst Presentation (pdf)](https://github.com/geotracker-team/GeoTracker/blob/dsm9-patch-1/1st%20Presentation.pdf)
+
+# 1rst Sprint
+In this first sprint we will deliver the following:
+
+1. Technical document
+
+   * Requirements
+   * Main use cases
+   * General architecture
+   * Data model
+   * Product backlog
+   * Sprint backlog tasks + dedication time to each one (an estimation)
+   * Main screens design mockup
+   * Navigation schema between activities
+
+1. Android prototype app
+
+   * Main screenshot files (running app)
+   * Localization (two languages at least)
+   * Github reference to the code  
