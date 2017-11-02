@@ -28,7 +28,7 @@ In this first sprint we will deliver the following:
 
 1. Technical document
 
-   * Requirements
+   * [Requeriments](https://github.com/geotracker-team/GeoTracker/wiki/Requeriments)
    * Main use cases
    * General architecture
    * Data model
