@@ -41,6 +41,8 @@ As a result of the meeting we have elaborated the following documents:
 - Ideas analysis report
 
 # 1rst Sprint
+Date: November 6, 2017
+
 In this first sprint we will deliver the following:
 
 1. Technical document
