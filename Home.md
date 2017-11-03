@@ -49,7 +49,7 @@ In this first sprint we will deliver the following:
 
    * [Requeriments](https://github.com/geotracker-team/GeoTracker/wiki/Requeriments)
    * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
-   * General architecture
+   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
    * Data model
    * [Product backlog](https://app.zenhub.com/workspace/o/geotracker-team/geotracker/boards)
    * Sprint backlog tasks + dedication time to each one (an estimation)
