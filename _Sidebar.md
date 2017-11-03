@@ -3,3 +3,4 @@
 ### [1rst Sprint](https://github.com/geotracker-team/GeoTracker/wiki#1rst-sprint)
   * [Requirements](https://github.com/geotracker-team/GeoTracker/wiki/Requeriments)
   * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
+  * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
