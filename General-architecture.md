@@ -1,0 +1,1 @@
+![General architecture schema](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/dae7d8ec-6c3a-4ba9-b5b5-3562b14a9e0a)
