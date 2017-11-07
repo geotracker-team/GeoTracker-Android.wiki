@@ -6,6 +6,7 @@
   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
   * [Data model](https://github.com/geotracker-team/GeoTracker/wiki/Data-model)
   * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
+  * [Navigation schema between screens](https://github.com/geotracker-team/GeoTracker/wiki/Navigation-schema)
 ### [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
   * 24/10/2017
   * 31/10/2017
