@@ -1,7 +1,6 @@
 Because of the type of information to be treated would be preferable to use JSON instead of SQL.
 The hierarchy of entities will be:
 Company -> Project -> User -> Register
-****
 
 **Non-relational Data model (JSON)**
 
