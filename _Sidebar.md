@@ -6,3 +6,6 @@
   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
   * [Data model](https://github.com/geotracker-team/GeoTracker/wiki/Data-model)
 ### Daily Meetings
+  * 24/10/2017
+  * 31/10/2017
+  * 07/11/2017
