@@ -54,13 +54,14 @@ In this first sprint we will deliver the following:
    * [Product backlog](https://app.zenhub.com/workspace/o/geotracker-team/geotracker/boards)
    * Sprint backlog tasks + dedication time to each one (an estimation)
    * Main screens design mockup 
+     (See prototype app)
    * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
    * [Navigation schema between activities](https://github.com/geotracker-team/GeoTracker/wiki/Navigation-schema)
 
 1. Android prototype app
 
    * Main screenshot files (running app)
-   * Localization (two languages at least)
+   * Localization (four languages)
    * Github reference to the code  
 
 # Daily Meetings
