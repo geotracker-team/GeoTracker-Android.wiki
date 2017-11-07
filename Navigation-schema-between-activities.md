@@ -1,0 +1,1 @@
+![Navigation schema](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/086c51c0-7592-4fe5-8295-61e2fceab57b)
