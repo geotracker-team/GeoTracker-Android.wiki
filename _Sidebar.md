@@ -5,3 +5,4 @@
   * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
   * [Data model](https://github.com/geotracker-team/GeoTracker/wiki/Data-model)
+### Daily Meetings
