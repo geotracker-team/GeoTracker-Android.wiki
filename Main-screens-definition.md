@@ -11,7 +11,7 @@ Mobile App will have the following screens / layouts:
     - View of the record 
       . Edition of the record
   + Options 
-    
+
 Web Application will have the following screens / pages:
 
 * Login
