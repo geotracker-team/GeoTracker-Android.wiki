@@ -53,7 +53,8 @@ In this first sprint we will deliver the following:
    * [Data model](https://github.com/geotracker-team/GeoTracker/wiki/Data-model)
    * [Product backlog](https://app.zenhub.com/workspace/o/geotracker-team/geotracker/boards)
    * Sprint backlog tasks + dedication time to each one (an estimation)
-   * Main screens design mockup
+   * Main screens design mockup 
+   * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
    * Navigation schema between activities
 
 1. Android prototype app
