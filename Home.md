@@ -62,3 +62,4 @@ In this first sprint we will deliver the following:
    * Localization (two languages at least)
    * Github reference to the code  
 
+# Daily Meetings
