@@ -7,7 +7,6 @@
   * [Data model](https://github.com/geotracker-team/GeoTracker/wiki/Data-model)
   * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
   * [Navigation schema](https://github.com/geotracker-team/GeoTracker/wiki/Navigation-schema)
-  
   * [Sprint 1 meeting review](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-meeting-review)
 ### [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
   * 24/10/2017
