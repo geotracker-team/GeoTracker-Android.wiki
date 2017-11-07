@@ -64,7 +64,7 @@ In this first sprint we will deliver the following:
    * Localization (four languages)
    * Github reference to the code  
 
-1. [Sprint 1 meeting review](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-meeting-review)
+1. [Sprint 1 review meeting](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-review-meeting)
 
 
 # Daily Meetings
