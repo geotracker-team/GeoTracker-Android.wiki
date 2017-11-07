@@ -5,7 +5,7 @@
   * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
   * [Data model](https://github.com/geotracker-team/GeoTracker/wiki/Data-model)
-### Daily Meetings
+### [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
   * 24/10/2017
   * 31/10/2017
   * 07/11/2017
