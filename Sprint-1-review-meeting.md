@@ -4,7 +4,8 @@ In this meeting the developement team had presented prototype of the product and
 
 We have recibed the following comments:
 
- + It will be interesting to the final product improve the navigability, ussing an AppBar with a Back button and Option button
- + Tasks in Sprint backlog must be smaller to better distribute the effort
+ + It will be interesting to the final product improve the navigability, ussing an AppBar with a Back button and Option button.
+  + Include an ‘Add record’ button In the map.
+ + Tasks in Sprint backlog must be smaller to better distribute the effort.
  + All team members must know thecniques of project implementation and structure of documentation
- + Next scrum master will be Lojpur Dejan
+ + Next scrum master will be Lojpur Dejan.
