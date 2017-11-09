@@ -1,5 +1,10 @@
 ### [WorkShop](https://github.com/geotracker-team/GeoTracker/wiki#workshop)
 ### [Focus Group](https://github.com/geotracker-team/GeoTracker/wiki#focus-group)
+  * [Tracking script](https://app.zenhub.com/files/108883610/9d92e0bc-0804-4346-9bde-4eb72e30a548/download)
+  * [Focus group presentation](https://app.zenhub.com/files/108883610/e6921f2e-7048-47fb-85e9-72e62f60fd00/download)
+  * [Session Summary](https://app.zenhub.com/files/108883610/9ae3bdc6-bd67-42ae-a016-2718088e2165/download)
+  * [Ideas analysis report](https://app.zenhub.com/files/108883610/e40263e3-02c7-4522-a37a-7b0e035bdb68/download)
+
 ### [1rst Sprint](https://github.com/geotracker-team/GeoTracker/wiki#1rst-sprint)
   * [Requirements](https://github.com/geotracker-team/GeoTracker/wiki/Requeriments)
   * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
