@@ -31,14 +31,14 @@ Date: October 18, 2017
 Focus Group meeting serve to capture needs and feelings about different aspects of the future system, in this way we can better lay the foundations and the way forward for the development of the project. For this reason, and based on the fact that as individuals we all have different feelings, we ask you to openly express your opinions on the different topics that will be discussed later. Any kind of contribution in this regard will be constructive, so you should feel free when expressing their ideas.
 
 Documentation devoloped for this meeting are:
-- Session Summary
-- Focus group presentation
+- [Tracking script](https://app.zenhub.com/files/108883610/9d92e0bc-0804-4346-9bde-4eb72e30a548/download)
+- [Focus group presentation](https://app.zenhub.com/files/108883610/e6921f2e-7048-47fb-85e9-72e62f60fd00/download)
 
 Date: October 25, 2017
 
 As a result of the meeting we have elaborated the following documents:
-- Session summary
-- Ideas analysis report
+- [Session Summary](https://app.zenhub.com/files/108883610/9ae3bdc6-bd67-42ae-a016-2718088e2165/download)
+- [Ideas analysis report](https://app.zenhub.com/files/108883610/e40263e3-02c7-4522-a37a-7b0e035bdb68/download)
 
 # 1rst Sprint
 Date: November 6, 2017
