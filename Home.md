@@ -66,6 +66,9 @@ In this first sprint we will deliver the following:
 
 1. [Sprint 1 review meeting](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-review-meeting)
 
+# 2n Sprint
+Date: November 21, 2017
+
 
 # Daily Meetings
 
