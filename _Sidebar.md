@@ -12,3 +12,4 @@
   * 24/10/2017
   * 31/10/2017
   * [08/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08)
+  * [09/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-09)
