@@ -3,3 +3,5 @@ This are the topics commented at daily meeting:
 - Xavier is working and almost finishing the add field issue.
 - David has revised localization and he will began workin in historic of records activity.
 - Dejan has finished translation into Bosnian
+
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08) 
