@@ -4,4 +4,4 @@ This are the topics commented at daily meeting:
 - David has revised localization and he will began workin in historic of records activity.
 - Dejan has finished translation into Bosnian
 
-[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08) 
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08) | [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-13)
