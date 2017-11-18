@@ -5,4 +5,4 @@
 - Xavier had finished the add personalized field functionality and he will work on set up the sensors and get their data. He all will modify the structure of JSONRecord who it's uses in all around de App.
 - Dejan has finished the revision of the change between vertical and horizontal without loss of data. 
 
- 
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-13)
