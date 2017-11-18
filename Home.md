@@ -68,6 +68,7 @@ In this first sprint we will deliver the following:
 
 # 2n Sprint
 Date: November 27, 2017
+The general purpose of this sprint is make de App functional with sample data stored in movil device.
 
 
 # Daily Meetings
