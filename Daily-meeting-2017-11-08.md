@@ -5,3 +5,4 @@ In our daily meeting we have treated the following topics:
 * Dejan will work in translation of the app to Bosnian
 * Dejan, as sprint leader, will work in the management of the project, assigning issues, following the state of the project, ...
  
+[Next daily meeting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-09)
