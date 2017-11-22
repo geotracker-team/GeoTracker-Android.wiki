@@ -6,3 +6,4 @@
 - Dejan has finished the revision of the change between vertical and horizontal without loss of data. 
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-13)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
