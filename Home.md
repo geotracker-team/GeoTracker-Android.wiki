@@ -78,3 +78,4 @@ The general purpose of this sprint is make de App functional with sample data st
   * [09/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-09)
   * [13/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-13)
   * [15/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-15)
+  * [21/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
