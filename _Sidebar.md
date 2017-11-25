@@ -13,7 +13,8 @@
   * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
   * [Navigation schema](https://github.com/geotracker-team/GeoTracker/wiki/Navigation-schema)
   * [Sprint 1 review meeting](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-review-meeting)
-### [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
+### 2n Sprint
+#### [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
   * [08/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08)
   * [09/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-09)
   * [13/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-13)
