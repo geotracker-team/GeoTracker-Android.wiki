@@ -71,6 +71,7 @@ Date: November 27, 2017
 
 The general purpose of this sprint is make de App functional with sample data stored in movil device.
 
+The first step in Sprint have been [Sprint 2 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2--planning)
 
 ## Daily Meetings
 
