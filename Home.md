@@ -72,7 +72,7 @@ Date: November 27, 2017
 The general purpose of this sprint is make de App functional with sample data stored in movil device.
 
 
-# Daily Meetings
+## Daily Meetings
 
   * [08/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08)
   * [09/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-09)
