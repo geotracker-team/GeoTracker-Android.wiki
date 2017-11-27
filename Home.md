@@ -73,8 +73,9 @@ The general purpose of this sprint is make de App functional with sample data st
 
 The first step in Sprint have been [Sprint 2 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2--planning)
 
-[Sprint 2 review](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2-review)
-[Sprint 2 retrospective](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2-retrospective)
+- [Sprint 2 review](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2-review)
+
+- [Sprint 2 retrospective](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2-retrospective)
 
 ## Daily Meetings
 
