@@ -25,5 +25,5 @@
 ### 3n Sprint
 
 
-#### Daily meetings
-    + [29/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-29)
+* Daily meetings
+    + [28/11/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/28-11-2017)
