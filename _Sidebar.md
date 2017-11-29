@@ -22,3 +22,8 @@
     + [15/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-15)
     + [21/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
     + [24/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-24)
+### 3n Sprint
+
+
+#### Daily meetings
+    + [29/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-29)
