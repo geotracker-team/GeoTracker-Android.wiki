@@ -5,7 +5,7 @@
   * [Session Summary](https://app.zenhub.com/files/108883610/9ae3bdc6-bd67-42ae-a016-2718088e2165/download)
   * [Ideas analysis report](https://app.zenhub.com/files/108883610/e40263e3-02c7-4522-a37a-7b0e035bdb68/download)
 
-### [1rst Sprint](https://github.com/geotracker-team/GeoTracker/wiki#1rst-sprint)
+### [1st Sprint](https://github.com/geotracker-team/GeoTracker/wiki#1rst-sprint)
   * [Requirements](https://github.com/geotracker-team/GeoTracker/wiki/Requeriments)
   * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
@@ -13,7 +13,7 @@
   * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
   * [Navigation schema](https://github.com/geotracker-team/GeoTracker/wiki/Navigation-schema)
   * [Sprint 1 review meeting](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-review-meeting)
-### 2n Sprint
+### 2nd Sprint
   * [Sprint 2 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2--planning)
   * [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
     + [08/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08)
@@ -22,7 +22,7 @@
     + [15/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-15)
     + [21/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
     + [24/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-24)
-### 3n Sprint
+### 3rd Sprint
 
 
 * Daily meetings
