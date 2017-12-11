@@ -85,3 +85,6 @@ The first step in Sprint have been [Sprint 2 planning](https://github.com/geotra
   * [15/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-15)
   * [21/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
   * [24/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-24)
+* [11/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-11)
+* [5/12/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-5)
+* [4/12/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-4)
