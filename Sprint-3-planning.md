@@ -7,7 +7,10 @@ Tasks included in this Sprint are:
     - Prepare App to connect to internet
     - Select the project in which to work
     - Change style and functionality of Record view layout
-    - 
+    - Connect the use of sensors with the SharedPreferences
+    - Ability to add a new marker in the position using a LongClick
+    - Improve usability of the application menu
+    - Add option to activate/deactivate automatic follow in Map
 
 + In **Web Application** we will create the following elements:
     - Database estructure in Postgressql.
