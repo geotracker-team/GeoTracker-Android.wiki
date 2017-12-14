@@ -7,8 +7,8 @@ Tasks included in this Sprint are:
 - mmmm
 
 + In Web Application we will create the following elements:
-- Database estructure in Postgressql.
-- Datasources configuration in Jboss.
+    - Database estructure in Postgressql.
+    - Datasources configuration in Jboss.
 - General structure of Java Enterprise Application and web Application (main page, header, menu and css).
 - POJO classes to store information in tables of database.
 - API of functions to acces database.
