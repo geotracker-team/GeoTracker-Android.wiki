@@ -90,10 +90,9 @@ The first step in Sprint have been [Sprint 2 planning](https://github.com/geotra
 The general purposes of this sprint are improve style and functionality of Android App and implement a first version of Server Application.
 
 
-
+## Daily Meetings
   * [4/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-4-12-2017)
   * [5/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-5-12-2017)
   * [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-11-12-2017)
-
 
 
