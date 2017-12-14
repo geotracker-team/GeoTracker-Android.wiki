@@ -85,8 +85,15 @@ The first step in Sprint have been [Sprint 2 planning](https://github.com/geotra
   * [15/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-15)
   * [21/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
   * [24/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-24)
+
+# 3r Sprint
+The general purposes of this sprint are improve style and functionality of Android App and implement a first version of Server Application.
+
+
+
   * [4/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-4-12-2017)
   * [5/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-5-12-2017)
   * [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-11-12-2017)
+
 
 
