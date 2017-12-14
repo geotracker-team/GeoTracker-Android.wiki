@@ -3,16 +3,16 @@ Sprint planning it’s the first step in the new Sprint. In it the whole team de
 The general Goals of this Sprint is the improve styling and user interaction in Android Add and the   implementation of main functionalities of Server Web Application in JBoss. This not include Web Services to send information to mobile device neither reception of information by Android mobile.
 
 Tasks included in this Sprint are:
-+ In Android App:
-- mmmm
++ In **Android App**:
+    - mmmm
 
-+ In Web Application we will create the following elements:
++ In **Web Application** we will create the following elements:
     - Database estructure in Postgressql.
     - Datasources configuration in Jboss.
-- General structure of Java Enterprise Application and web Application (main page, header, menu and css).
-- POJO classes to store information in tables of database.
-- API of functions to acces database.
-- Pages to manage projects, users and records.
-- Servlets to control projects, users and records.
+    - General structure of Java Enterprise Application and web Application (main page, header, menu and css).
+    - POJO classes to store information in tables of database.
+    - API of functions to access database.
+    - Pages to manage projects, users and records.
+    - Servlets to control projects, users and records.
 
 
