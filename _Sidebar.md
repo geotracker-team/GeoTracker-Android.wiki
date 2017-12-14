@@ -28,5 +28,6 @@
 * Daily meetings
     + [28/11/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-28-11-2017)
     + [05/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-5-12-2017)
+    + [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-11-12-2017)
 
 
