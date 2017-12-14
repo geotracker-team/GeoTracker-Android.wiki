@@ -23,7 +23,7 @@
     + [21/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
     + [24/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-24)
 ### 3rd Sprint
-
+  * [Sprint 3 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-3-planning)
 
 * Daily meetings
     + [28/11/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/28-11-2017)
