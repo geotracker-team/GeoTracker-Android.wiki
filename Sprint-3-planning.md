@@ -4,7 +4,10 @@ The general Goals of this Sprint is the improve styling and user interaction in 
 
 Tasks included in this Sprint are:
 + In **Android App**:
-    - mmmm
+    - Prepare App to connect to internet
+    - Select the project in which to work
+    - Change style and functionality of Record view layout
+    - 
 
 + In **Web Application** we will create the following elements:
     - Database estructure in Postgressql.
