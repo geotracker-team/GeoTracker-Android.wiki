@@ -6,4 +6,4 @@
 - Dejan is working in unifying styles in Web application, showing project and company name in records page and adding 'manager' field in users page.
 - Joan Josep is working in unifying style and improving usability in Android App.
 
-[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-05)
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-11)
