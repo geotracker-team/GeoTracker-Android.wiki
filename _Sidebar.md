@@ -30,4 +30,7 @@
     + [05/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-5-12-2017)
     + [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-11-12-2017)
 
+### 4th Sprint
 
+* Daily meetings
+    + [15/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-15)
