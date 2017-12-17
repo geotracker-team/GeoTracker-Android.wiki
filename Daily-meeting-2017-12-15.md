@@ -5,3 +5,5 @@
 - Xavier will work in creating Web Services to send records to Android.
 - Dejan is working in unifying styles in Web application, showing project and company name in records page and adding 'manager' field in users page.
 - Joan Josep is working in unifying style and improving usability in Android App.
+
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-15)
