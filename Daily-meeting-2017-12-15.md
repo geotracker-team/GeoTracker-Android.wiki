@@ -7,3 +7,4 @@
 - Joan Josep is working in unifying style and improving usability in Android App.
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-11)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-20)
