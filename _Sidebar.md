@@ -26,9 +26,9 @@
   * [Sprint 3 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-3-planning)
 
 * Daily meetings
-    + [28/11/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-28-11-2017)
-    + [05/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-5-12-2017)
-    + [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-11-12-2017)
+    + [28/11/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-11-28)
+    + [05/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-05)
+    + [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-11)
 
 ### 4th Sprint
 
