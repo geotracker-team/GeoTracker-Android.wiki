@@ -7,3 +7,4 @@
 - Dejan is unifying and improving style of web application. Also is adding funtionalities to records page.
 - Juanjo is improving style and performance of Android App until web services were implemented.
 
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-15)
