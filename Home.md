@@ -98,9 +98,9 @@ In the following documents, you can see the result and evolution of Sprint:
 - [Sprint 3 retrospective](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-3-retrospective)
 
 ## Daily Meetings
-  * [4/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-4-12-2017)
-  * [5/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-5-12-2017)
-  * [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-11-12-2017)
+  * [4/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-04)
+  * [5/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-05)
+  * [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-11)
 
 # 4th Sprint
 
