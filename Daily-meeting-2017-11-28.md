@@ -4,4 +4,4 @@
 
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-24)
-| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-28)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-04)
