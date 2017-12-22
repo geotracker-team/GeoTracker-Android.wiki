@@ -4,5 +4,5 @@
 - David has been working with the project management.
 
 
-[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-05)
+[<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-04)
 | [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-11)
