@@ -4,3 +4,4 @@
 - Dejan is working in creating global class to manage exceptions and extend in others classes.
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-21)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-28)
