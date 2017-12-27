@@ -1,3 +1,4 @@
 In this sprint we have presented the improvements developed this sprint.
 
-We have received the following comments:
+In the presentation if App improvements we have received the following comments:
+- 
