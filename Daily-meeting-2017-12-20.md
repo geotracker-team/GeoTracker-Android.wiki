@@ -8,3 +8,4 @@
 - Juanjo is improving style and performance of Android App until web services were implemented.
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-15)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-12-22)
