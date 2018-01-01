@@ -103,6 +103,11 @@ In the following documents, you can see the result and evolution of Sprint:
   * [11/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-11)
 
 # 4th Sprint
+The general purposes of this sprint is finish final details of App and web page and communicate them using webservices.
+
+In the following documents, you can see the development of the Sprint.
+
+- [Sprint 4 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-4-planning)
 
 ## Daily Meetings
   * [15/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-15)
