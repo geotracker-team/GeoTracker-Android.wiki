@@ -17,7 +17,8 @@ The general purpose of this sprint is complete some functionalities in web appli
   - Revise programation of historic layout to adapt to new information.
 
 ![img_0592](https://user-images.githubusercontent.com/33231266/34470184-1983adb0-ef2c-11e7-9005-8a8bf71501eb.PNG)
-![img_0591](https://user-images.githubusercontent.com/33231266/34470185-264ea766-ef2c-11e7-96d4-833ceabce5ba.PNG)
 ![img_0593](https://user-images.githubusercontent.com/33231266/34470186-2d7bcdac-ef2c-11e7-8ae1-a7a16c6c32e6.PNG)
+
+![img_0591](https://user-images.githubusercontent.com/33231266/34470185-264ea766-ef2c-11e7-96d4-833ceabce5ba.PNG)
 ![img_0594](https://user-images.githubusercontent.com/33231266/34470188-332a1ec0-ef2c-11e7-9ebe-6b0914be84b1.PNG)
 
