@@ -16,4 +16,4 @@ The general purpose of this sprint is complete some functionalities in web appli
   - Sinchronization of data between webservices and App local information.
   - Revise programation of historic layout to adapt to new information.
 
-![Sprint backlog 1](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/8a1fca1f-c2a4-4ba2-b0a8-bc8ebaad29c6)
+
