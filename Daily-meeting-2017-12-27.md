@@ -4,3 +4,5 @@
 - Juanjo has finished the low level function to communicate with webservices and use it in login layout in App. After this he will work in obtein webservices information of records and projects.
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-22)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2019-01-02)
+
