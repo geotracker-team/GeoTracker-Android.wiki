@@ -1,6 +1,8 @@
 # GeoTracker
-![Logo GeoTracker](![logo](https://user-images.githubusercontent.com/33231266/34639036-591ebe4c-f2d8-11e7-90e1-71b38c5a1337.PNG))
+![Logo GeoTracker](![logo](https://user-images.githubusercontent.com/33231266/34639036-591ebe4c-f2d8-11e7-90e1-71b38c5a1337.png))
 ![img_0592](https://user-images.githubusercontent.com/33231266/34470184-1983adb0-ef2c-11e7-9005-8a8bf71501eb.PNG)
+
+https://user-images.githubusercontent.com/33231266/34639036-591ebe4c-f2d8-11e7-90e1-71b38c5a1337.png
 
 Welcome to the GeoTracker wiki!
 
