@@ -116,3 +116,4 @@ In the following documents, you can see the development of the Sprint.
   * [22/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-22)
   * [27/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-27)
   * [02/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-02)
+  * [05/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-05)
