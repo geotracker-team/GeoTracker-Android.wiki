@@ -4,4 +4,4 @@
 - Dejan has finished include extra fields in records page. He will start redirection to login in users page and records page.
 
 [<< Previous daily meeting](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-27)
-| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2019-01-05)
+| [Next daily metting >>](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2018-01-05)
