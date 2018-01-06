@@ -1,3 +1,4 @@
+![Logo GeoTracker](![logo](https://user-images.githubusercontent.com/33231266/34639036-591ebe4c-f2d8-11e7-90e1-71b38c5a1337.png))
 # GeoTracker
 Welcome to the GeoTracker wiki!
 
