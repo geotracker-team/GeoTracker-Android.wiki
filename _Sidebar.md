@@ -1,8 +1,8 @@
 ### [Home](https://github.com/geotracker-team/GeoTracker-Android/wiki)
-### [WorkShop](https://github.com/geotracker-team/GeoTracker/wiki#workshop)
 ### Screenshoots
   * [Android App](https://github.com/geotracker-team/GeoTracker-Android/wiki/Screenshoots-app)
   * [Web application](https://github.com/geotracker-team/GeoTracker-Android/wiki/Screenshoots-web)
+### [WorkShop](https://github.com/geotracker-team/GeoTracker/wiki#workshop)
 ### [Focus Group](https://github.com/geotracker-team/GeoTracker/wiki#focus-group)
   * [Tracking script](https://app.zenhub.com/files/108883610/9d92e0bc-0804-4346-9bde-4eb72e30a548/download)
   * [Focus group presentation](https://app.zenhub.com/files/108883610/e6921f2e-7048-47fb-85e9-72e62f60fd00/download)
