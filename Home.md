@@ -14,9 +14,9 @@ In this document we will expose the initial product requirements, including func
 # Screenshoots
 Geotracker has two different parts:
 - Android App: Creation and edition of new records using maps.
-  (Show screenshoots)
+  ([Open screenshoots](https://github.com/geotracker-team/GeoTracker-Android/wiki/Screenshoots-web))
 - Web application: Creation of users and projects and viewing of records
-  (Show screenshoots)
+  ([Open screenshoots](https://github.com/geotracker-team/GeoTracker-Android/wiki/Screenshoots-app))
 
 # Workshop
 Date: October 10, 2017
