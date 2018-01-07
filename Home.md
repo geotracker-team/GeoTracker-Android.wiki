@@ -11,6 +11,12 @@ GeoTracker is a system that collects information / records at a specific geograp
 The data collected by the app will be sent to a server that will store them and process them as needed. The result will be visible and consultable through an API or Web system.
 In this document we will expose the initial product requirements, including functionalities, layouts, case of use and data model.
  
+# Screenshoots
+Geotracker has two different parts:
+- Android App: Creation and edition of new records using maps.
+  (Show screenshoots)
+- Web application: Creation of users and projects and viewing of records
+  (Show screenshoots)
 
 # Workshop
 Date: October 10, 2017
