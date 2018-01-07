@@ -2,14 +2,14 @@
 ### Screenshoots
   * [Android App](https://github.com/geotracker-team/GeoTracker-Android/wiki/Screenshoots-app)
   * [Web application](https://github.com/geotracker-team/GeoTracker-Android/wiki/Screenshoots-web)
-### [WorkShop](https://github.com/geotracker-team/GeoTracker/wiki#workshop)
-### [Focus Group](https://github.com/geotracker-team/GeoTracker/wiki#focus-group)
+### WorkShop
+### Focus Group
   * [Tracking script](https://app.zenhub.com/files/108883610/9d92e0bc-0804-4346-9bde-4eb72e30a548/download)
   * [Focus group presentation](https://app.zenhub.com/files/108883610/e6921f2e-7048-47fb-85e9-72e62f60fd00/download)
   * [Session Summary](https://app.zenhub.com/files/108883610/9ae3bdc6-bd67-42ae-a016-2718088e2165/download)
   * [Ideas analysis report](https://app.zenhub.com/files/108883610/e40263e3-02c7-4522-a37a-7b0e035bdb68/download)
 
-### [1st Sprint](https://github.com/geotracker-team/GeoTracker/wiki#1rst-sprint)
+### 1st Sprint
   * [Requirements](https://github.com/geotracker-team/GeoTracker/wiki/Requeriments)
   * [Main use cases](https://github.com/geotracker-team/GeoTracker/wiki/Main-use-cases)
   * [General architecture](https://github.com/geotracker-team/GeoTracker/wiki/General-architecture)
@@ -17,7 +17,7 @@
   * [Main screens definition](https://github.com/geotracker-team/GeoTracker/wiki/Main-screens-definition)
   * [Navigation schema](https://github.com/geotracker-team/GeoTracker/wiki/Navigation-schema)
   * [Sprint 1 review meeting](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-1-review-meeting)
-### [2nd Sprint](https://github.com/geotracker-team/GeoTracker-Android/wiki#2nd-sprint)
+### 2nd Sprint
   * [Sprint 2 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-2--planning)
   * [Daily Meetings](https://github.com/geotracker-team/GeoTracker/wiki#daily-meetings)
     + [08/11/2017](https://github.com/geotracker-team/GeoTracker/wiki/Daily-meeting-2017-11-08)
