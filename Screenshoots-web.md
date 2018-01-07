@@ -22,5 +22,6 @@ Records can by viewed from web, but creation and edition it's done in Android Ap
 Records can have additional fields defined by user
 ![Extra fields](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/02b641f2-f050-40ff-9fef-9e6576738822)
 
-
+Records information can be exported to cs files
+![Export csv](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/10157107-3b9b-40c1-a934-d249a0db6f5b)
 
