@@ -15,6 +15,7 @@ Record are created and viewed in the main map
 ![General map](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/2ee7801c-a975-4cff-85de-54e8f8e3d1e9)
 
 Record view details
+
 ![Record view](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/74342736-4eec-40b8-8dc3-7fab5b2dac02)
 
 Record edit details
