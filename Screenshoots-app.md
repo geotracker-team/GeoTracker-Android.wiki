@@ -19,10 +19,12 @@ Record view details
 ![Record view](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/74342736-4eec-40b8-8dc3-7fab5b2dac02)
 
 Record edit details
+
 ![Record edition](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/420dffe5-61ce-454d-9780-0b81a009e660)
 
 User can create extra fields in record
 ![Extra fields](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/2422a2c6-31e7-4511-8812-872485fee8ce)
 
 Search of record historic
+
 ![Historic records](https://images.zenhubusercontent.com/59f762b28a75884b908558c1/c6544f64-9693-4903-b389-97bcb07a9856)
