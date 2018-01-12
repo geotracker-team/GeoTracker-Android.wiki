@@ -4,7 +4,7 @@ To develop this Sprint we have dedicated 1 member of the team to App improvement
 
 Professors disagree with our work distribution, because they don't like specialitation and they think all the members may know all the development environments.
 
-In the presentation if App improvements we have received the following comments:
+In the presentation of App improvements we have received the following comments:
 - There is substancial change since the last Sprint.
 - Interface of App need some small improvements, especially the layout to select projects.
 - If we have time it will be interesting adding any new functionality.
