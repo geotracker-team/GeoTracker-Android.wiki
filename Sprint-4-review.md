@@ -1,0 +1,1 @@
+In this sprint we have presented the final development of the project, including Android App and Server web page.
