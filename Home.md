@@ -128,3 +128,12 @@ In the following documents, you can see the development of the Sprint.
   * [02/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-02)
   * [05/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-05)
   * [05/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-08)
+
+# Final presentation
+
+In the final presentation of the project we must show our product and the project to introduce it in the market.
+We also will define the next functionalities we would like to include in next versions of the product.
+
+- [Sprint 4 planning](https://github.com/geotracker-team/GeoTracker/wiki/Sprint-4-planning)
+
+- [Future development](https://github.com/geotracker-team/GeoTracker/wiki/futur_development)
