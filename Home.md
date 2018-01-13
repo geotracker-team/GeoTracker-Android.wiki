@@ -134,6 +134,6 @@ In the following documents, you can see the development of the Sprint.
 In the final presentation of the project we must show our product and the project to introduce it in the market.
 We also will define the next functionalities we would like to include in next versions of the product.
 
-- [Final presentation planning](https://github.com/geotracker-team/GeoTracker/wiki/final_presentation-planning)
+- [Final presentation planning](https://github.com/geotracker-team/GeoTracker/wiki/Final_presentation-planning)
 
 - [Future development](https://github.com/geotracker-team/GeoTracker/wiki/futur_development)
