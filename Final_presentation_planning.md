@@ -10,3 +10,10 @@ Presentation will be divided in the following parts:
 - Financial analisys. Exposition of project of implantation of the producto, including costs, princing, incomes and final result. David
 - Conclusions and perspective of future. Juanjo
 
+Issues we want to improvent before the final presentation are:
++ Server web page
+  - Exportation to csv of only filtered records
+  - Addition of a Google Maps in record page
+
++ Android App 
+  - Historic of record must only show of selected project
