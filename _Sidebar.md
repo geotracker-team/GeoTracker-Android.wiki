@@ -37,6 +37,8 @@
 
 ### 4th Sprint
   * [Sprint 4 planning](https://github.com/geotracker-team/GeoTracker-Android/wiki/Sprint-4-planning)
+  * [Sprint 4 review](https://github.com/geotracker-team/GeoTracker-Android/wiki/Sprint-4-review)
+  * [Sprint 4 retrospective](https://github.com/geotracker-team/GeoTracker-Android/wiki/Sprint-4-retrospective)
   * Daily meetings
     + [15/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-15)
     + [20/12/2017](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2017-12-20)
