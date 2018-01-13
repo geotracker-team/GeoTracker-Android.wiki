@@ -17,3 +17,4 @@ Issues we want to improvent before the final presentation are:
 
 + Android App 
   - Historic of record must only show of selected project
+  - Refreshing of new records after been synchronized 
