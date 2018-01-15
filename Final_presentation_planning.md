@@ -16,5 +16,6 @@ Issues we want to improvent before the final presentation are:
   - Addition of a Google Maps in record page
 
 + Android App 
-  - Historic of record must only show of selected project
-  - Refreshing of new records after been synchronized 
+  - Historic of record must only show of selected project.
+  - Add and delete extra fields in the edition of the record.
+  - Refreshing of new records after been synchronized.
