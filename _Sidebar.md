@@ -47,3 +47,7 @@
     + [02/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-02)
     + [05/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-05)
     + [08/01/2018](https://github.com/geotracker-team/GeoTracker-Android/wiki/Daily-meeting-2018-01-08)
+
+### Final presentation
+  * [Final presentation planning](https://github.com/geotracker-team/GeoTracker/wiki/Final_presentation_planning)
+  * [Future development](https://github.com/geotracker-team/GeoTracker/wiki/Futur_development)
