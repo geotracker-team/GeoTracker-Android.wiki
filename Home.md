@@ -136,4 +136,4 @@ We also will define the next functionalities we would like to include in next ve
 
 - [Final presentation planning](https://github.com/geotracker-team/GeoTracker/wiki/Final_presentation_planning)
 
-- [Future development](https://github.com/geotracker-team/GeoTracker/wiki/futur_development)
+- [Future development](https://github.com/geotracker-team/GeoTracker/wiki/Futur_development)
