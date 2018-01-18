@@ -137,3 +137,5 @@ We also will define the next functionalities we would like to include in next ve
 - [Final presentation planning](https://github.com/geotracker-team/GeoTracker/wiki/Final_presentation_planning)
 
 - [Future development](https://github.com/geotracker-team/GeoTracker-Android/wiki/Future_development)
+
+- [Final presentation]([https://app.zenhub.com/files/108883610/e333f304-e5a4-4402-b08f-3732529d00f6/download](https://app.zenhub.com/files/108883610/e333f304-e5a4-4402-b08f-3732529d00f6/download))
